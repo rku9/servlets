@@ -1,0 +1,21 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8" isErrorPage="true" %>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body bgcolor="red">
+Error from the error.jsp file.
+	<%
+		//here we can define how the error page would like.
+		//here we can use the implicitly created exception object.
+		//but we have to get it first.
+		//we have to mention where the error might happen to call this page.
+		//to use the exceptio object we have set the isErrorPage to true in the 
+		//directive tag.
+	%>
+	<%= exception.getMessage() %>
+</body>
+</html>

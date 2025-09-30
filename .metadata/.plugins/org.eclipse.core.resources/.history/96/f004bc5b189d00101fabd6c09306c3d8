@@ -1,0 +1,9 @@
+package com.jstl;
+
+import java.net.http.HttpClient;
+
+import jakarta.servlet.http.HttpServlet;
+
+public class JstlServlet extends HttpServlet{
+
+}

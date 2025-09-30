@@ -1,0 +1,6 @@
+#Tomcat publish data
+#Tue Sep 30 10:22:08 IST 2025
+org.eclipse.jst.jee.server\:JDBCProject=C\:\\Users\\rkucr\\Downloads\\apache-tomcat-11.0.11\\apache-tomcat-11.0.11\\wtpwebapps\\JDBCProject
+org.eclipse.jst.jee.server\:JSTL=C\:\\Users\\rkucr\\Downloads\\apache-tomcat-11.0.11\\apache-tomcat-11.0.11\\wtpwebapps\\JSTL
+org.eclipse.jst.jee.server\:LoginModule=C\:\\Users\\rkucr\\Downloads\\apache-tomcat-11.0.11\\apache-tomcat-11.0.11\\wtpwebapps\\LoginModule
+org.eclipse.jst.jee.server\:ServletApp=C\:\\Users\\rkucr\\Downloads\\apache-tomcat-11.0.11\\apache-tomcat-11.0.11\\wtpwebapps\\ServletApp

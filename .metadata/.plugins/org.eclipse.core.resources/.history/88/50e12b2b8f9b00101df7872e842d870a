@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+<h1>Hello World</h1>
+	<form action="add">
+	Enter first number : <input type="number" name="num1"><br>
+	Enter second number : <input type="number" name="num2"><br>
+	<input type="submit">
+	</form>
+	<!-- 
+		now this will go the /add/?num1=x&num2=y address. 4
+		to run a method when this URL is hit, we need the
+	    servlet.
+	 --> 
+	
+</body>
+</html>

@@ -1,0 +1,48 @@
+package com.servlet;
+import java.io.IOException;
+import java.io.PrintWriter;
+import java.net.http.HttpRequest;
+
+import jakarta.servlet.RequestDispatcher;
+import jakarta.servlet.ServletException;
+import jakarta.servlet.http.HttpServlet;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+
+@SuppressWarnings("unused")
+public class AddServlet extends HttpServlet {
+	
+	//changing the name to doPost to make it clear that we want 
+	//to work with the post method in the html file.
+	//if the method in the html form is get then the servlet calls
+	//calls the doGet and for the post it calls the doPost.
+	//if we change the method to doPost then we need to specify the
+	//method to post in the html forms.
+	//we can change this in the inspect tab of the browser for that req.
+	public void doPost(HttpServletRequest request, 
+			 HttpServletResponse response) {
+		 int i = Integer.parseInt(request.getParameter("num1"));
+		 int j = Integer.parseInt(request.getParameter("num2"));
+		 
+//		 try {
+//			 PrintWriter out = response.getWriter();
+//			 out.println("final result: "+(i+j));
+//		} catch (IOException e) {
+//			// TODO Auto-generated catch block
+//			e.printStackTrace();
+//		}
+		 
+		 //calling some other servlet from here.
+		 //2 options: request dispatcher and redirect
+		 RequestDispatcher dispatcher = request.getRequestDispatcher("square");
+		 try {
+			dispatcher.forward(request, response);
+		} catch (ServletException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (IOException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	 }
+}

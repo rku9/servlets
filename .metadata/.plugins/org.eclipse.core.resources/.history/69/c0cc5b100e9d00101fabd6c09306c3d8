@@ -1,0 +1,26 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8" isErrorPage="true" %>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body bgcolor="red">
+Error from the error.jsp file.
+	
+	<%= exception.getMessage() %>
+</body>
+</html>
+<!--  
+//try {
+		//int x = 9/0;
+		//} catch (Exception e) {
+			//out.println("Error " + e.getMessage());
+		//}
+	//the above is fine in java code, but here we create
+	//a separate page.
+	//that page will be dedicated for the error.
+	//here we have to first mention that the error page must
+	//be printed if something bad happens.
+	//done in the page tag. -->

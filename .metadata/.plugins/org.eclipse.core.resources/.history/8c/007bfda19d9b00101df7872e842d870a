@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+<h1>Hello World</h1>
+	<form action="add" method="post">
+	<!-- the type number just makes it possible to inc/dec the
+		 value by pressing the up and down keys. It's passed in
+		 String format.
+	 -->
+	Enter first number : <input type="number" name="num1"><br>
+	Enter second number : <input type="number" name="num2"><br>
+	<button type="submit">Click to Add</button>
+	</form>
+	<!-- 
+		now this will go the /add/?num1=x&num2=y address. 4
+		to run a method when this URL is hit, we need the
+	    servlet.
+	 --> 
+	 
+	 
+	 <form action="square" method="get">
+	<!-- the type number just makes it possible to inc/dec the
+		 value by pressing the up and down keys. It's passed in
+		 String format.
+	 -->
+	Enter first number : <input type="number" name="num1"><br>
+	Enter second number : <input type="number" name="num2"><br>
+	<button type="submit">Click to Square</button>
+	</form>
+	
+</body>
+</html>

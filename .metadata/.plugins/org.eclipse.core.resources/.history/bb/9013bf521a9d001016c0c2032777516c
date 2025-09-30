@@ -1,0 +1,11 @@
+package com.jstl;
+
+import java.net.http.HttpClient;
+
+import jakarta.servlet.http.HttpServlet;
+
+
+@SuppressWarnings({"serial", "unused"})
+public class JstlServlet extends HttpServlet{
+	
+}

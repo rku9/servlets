@@ -1,0 +1,13 @@
+INDEX VERSION 1.4+C:\Users\rkucr\eclipse-workspace\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+4175600569.index
+1819585658.index
+3529671429.index
+1311751962.index
+3406229456.index
+3106956.index
+1224835237.index
+593874659.index
+679471055.index
+3216739921.index
+1685331209.index
+3216739921.index

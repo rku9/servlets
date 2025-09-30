@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+<h1>Hello World</h1>
+	<form action="add">
+	Enter first number : <input type="number" name="num1"><br>
+	Enter second number : <input type="number" name="num2"><br>
+	<button type="submit">Click to Add</button>
+	</form>
+</body>
+</html>

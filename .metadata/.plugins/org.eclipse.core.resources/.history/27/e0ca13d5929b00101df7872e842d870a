@@ -1,0 +1,29 @@
+package com.servlet;
+import java.io.IOException;
+import java.io.PrintWriter;
+import java.net.http.HttpRequest;
+
+import jakarta.servlet.http.HttpServlet;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+
+@SuppressWarnings("unused")
+public class AddServlet extends HttpServlet {
+	
+	//changing the name to doPost to make it clear that we want 
+	//to work with the post method in the html file.
+	public void doPost(HttpServletRequest request, 
+			 HttpServletResponse response) {
+		 int i = Integer.parseInt(request.getParameter("num1"));
+		 int j = Integer.parseInt(request.getParameter("num2"));
+		 
+		 try {
+			 PrintWriter out = response.getWriter();
+			 out.println("final result: "+(i+j));
+		} catch (IOException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		 
+	 }
+}
