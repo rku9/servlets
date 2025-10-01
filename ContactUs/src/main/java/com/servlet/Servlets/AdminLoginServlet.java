@@ -1,4 +1,4 @@
-package com.servlet;
+package com.servlet.Servlets;
 
 import jakarta.servlet.RequestDispatcher;
 import jakarta.servlet.ServletException;
@@ -14,16 +14,18 @@ import java.sql.DriverManager;
 import java.sql.PreparedStatement;
 import java.sql.SQLException;
 
+@SuppressWarnings("serial")
 @WebServlet("/admin/login")
 public class AdminLoginServlet extends HttpServlet {
-		public void doPost(HttpServletRequest request, HttpServletResponse response) {
+		public void doGet(HttpServletRequest request, HttpServletResponse response) {
+			String ctx = request.getContextPath();
 			try {
 				HttpSession session = request.getSession();
-				if(session.getAttribute("email")==null) {
-					response.sendRedirect("login.jsp");
+				if(session == null || session.getAttribute("email") == null) {
+					response.sendRedirect(ctx + "/login.jsp");
 				} else {
 					//send to the request
-					
+					response.sendRedirect(ctx + "/admin/contactus/requests");
 				}
 				
 			} catch (IOException e) {
